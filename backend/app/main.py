@@ -1,4 +1,4 @@
-﻿from fastapi import FastAPI, UploadFile, File
+from fastapi import FastAPI, UploadFile, File
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from dotenv import load_dotenv
@@ -416,7 +416,7 @@ Study Notes:
 
                     temperature=0.3,
 
-                    max_output_tokens=4000
+                    max_output_tokens=2500
                 )
             )
 
@@ -543,14 +543,14 @@ def generate_quiz(data: QuizRequest):
     prompt = f"""
 You are an expert AI quiz generator.
 
-Create exactly 10 multiple-choice questions from the study notes.
+Create exactly 5 multiple-choice questions from the study notes.
 
 Difficulty level:
 {difficulty}
 
 Requirements:
 
-- Exactly 10 questions.
+- Exactly 5 questions.
 - Exactly 4 options for every question.
 - Only one option must be correct.
 - The answer field must contain the exact text of the correct option.
@@ -579,7 +579,7 @@ Study Notes:
 
                 temperature=0.3,
 
-                max_output_tokens=6000
+                max_output_tokens=3000
             )
         )
 
@@ -728,7 +728,7 @@ Study Notes:
 
                 temperature=0.3,
 
-                max_output_tokens=3000
+                max_output_tokens=1500
             )
         )
 
