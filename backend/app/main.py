@@ -728,7 +728,7 @@ Study Notes:
 
                 temperature=0.3,
 
-                max_output_tokens=3000
+                max_output_tokens=1500
             )
         )
 
